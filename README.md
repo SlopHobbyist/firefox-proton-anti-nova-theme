@@ -1,3 +1,5 @@
+> Slop fork, changes tab style
+
 # Firefox Proton Anti-Nova Theme
 
 A faithful CSS theme and icon pack that restores Firefox's classic **Proton** interface and iconography on modern Firefox builds where the **Nova** redesign is enabled by default.
